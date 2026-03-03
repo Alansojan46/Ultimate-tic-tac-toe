@@ -1,0 +1,19 @@
+# Compiled files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.out
+
+# DLLs
+*.dll
+*.a
+
+# Build folders
+build/
+Debug/
+Release/
+
+# Logs
+*.log
